@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map-dark-narrow.svg">
   <source media="(max-width: 600px)" srcset="assets/map-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.svg">
-  <img alt="Map of Abtin Dahaei's work since 2018. Algorithms: Codeforces. Backend: GeekVP, Fabrinow, Shenakht, django-actlog, TopicMail. AI agents and ML: TinyTimeTransformer, Aladdin, EEGMamba, LangChain, Shenakht AI." src="assets/map-light.svg" width="100%">
+  <img alt="Map of Abtin Dahaei's work since 2018. Algorithms: Codeforces. Backend: GeekVP, Fabrinow, Shenakht, django-actlog, TopicMail. AI agents and ML: TinyTimeTransformer, Aladdin, EEGMamba, LangChain, Shenakht AI. Education: BSc in August 2023, MSc in July 2026." src="assets/map-light.svg" width="100%">
 </picture>
 
 I build backends in Python and Django, and AI agents that do real work through them: handling email, managing tasks and meetings, answering questions about a course.
@@ -34,3 +34,8 @@ I competed as [dahaeehossein](https://codeforces.com/profile/dahaeehossein) from
 **Backend:** Python, Django, Django REST Framework, Channels, Celery, PostgreSQL, MySQL, Redis<br>
 **AI agents:** LangChain, LangGraph, RAG, Model Context Protocol, OpenRouter<br>
 **Shipping it:** Docker, GitHub Actions, Nginx, Linux, pytest
+
+## Education
+
+- **MSc in Computer Science**, Tarbiat Modares University, graduated July 2026<br>Thesis work on detecting emotion from EEG with Mamba models.
+- **BSc in Computer Engineering**, Babol Noshirvani University of Technology, graduated August 2023

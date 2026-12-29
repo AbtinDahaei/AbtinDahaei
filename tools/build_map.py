@@ -20,23 +20,24 @@ NODES = [
     ("b", "GeekVP", "2021 to 2023", (2021, 8), "Django REST APIs and SQL schemas", "geekvp"),
     ("b", "Fabrinow", "2025 to 2026", (2025, 5), "Multi-tenant web app in Django", "fabrinow"),
     ("b", "Shenakht", "2026", (2026, 2), "Learning platform, about 1000 users", "shenakht"),
-    ("b", "django-actlog", "Jul 2026", (2026, 7), "Event logging for Django, on PyPI", "actlog"),
+    ("b", "django-actlog", "Jul 2026", (2026, 7.6), "Event logging for Django, on PyPI", "actlog"),
     ("b", "TopicMail", "Dec 2026", (2026, 12), "Your Gmail as a Telegram group", "topicmail"),
     ("a", "TinyTimeTransformer", "Jun 2025", (2025, 6), "Small forecasting transformer", "ttt"),
     ("a", "Aladdin", "2025 to 2026", (2025, 8), "Assistant for email, tasks, meetings", "aladdin"),
     ("a", "EEGMamba", "Nov 2025", (2025, 11), "Emotion from EEG, for my MSc", "eeg"),
     ("a", "LangChain", "Dec 2025", (2025, 12), "Google Tasks toolkit, merged", "langchain"),
     ("a", "Shenakht AI", "2026", (2026, 2.5), "RAG chatbot and smart reports", "rag"),
+    ("e", "BSc", "Aug 2023", (2023, 8), "Computer Engineering", "bsc"),
+    ("e", "MSc", "Jul 2026", (2026, 7), "Computer Science", "msc"),
 ]
-LINK = ("shenakht", "rag")          # same product, both sides
-HEAD = {"b": "Backend", "a": "AI agents and ML", "c": "Algorithms"}
+HEAD = {"b": "Backend", "a": "AI agents and ML", "c": "Algorithms", "e": "Education"}
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 START, END = 2018.0, 2027.0
 STEP = 2.2                          # seconds each stop is lit
 
 THEMES = {
-    "dark": dict(bg="#0f1419", card="#171e26", line="#2c3640", ink="#eef2f5", mute="#9aa7b3", b="#4cc3a0", a="#f2a65a", c="#82b4f5"),
-    "light": dict(bg="#f8faf9", card="#ffffff", line="#cfd8d4", ink="#17211d", mute="#56645e", b="#0d7a5c", a="#b2560b", c="#1f5fae"),
+    "dark": dict(bg="#0f1419", card="#171e26", line="#2c3640", ink="#eef2f5", mute="#9aa7b3", b="#4cc3a0", a="#f2a65a", c="#82b4f5", e="#e893b5"),
+    "light": dict(bg="#f8faf9", card="#ffffff", line="#cfd8d4", ink="#17211d", mute="#56645e", b="#0d7a5c", a="#b2560b", c="#1f5fae", e="#a5386a"),
 }
 
 
@@ -85,7 +86,7 @@ def build(theme, narrow):
     pos, heads, y = {}, {}, 0
     if narrow:
         y = root[1] + root[3] + 26
-        for side in "cba":
+        for side in "cbae":
             heads[side] = (W - M - NW, y + 16); y += 32
             for n in [n for n in NODES if n[0] == side]:
                 pos[n[5]] = (W - M - NW, y); y += NH + 10
@@ -98,11 +99,13 @@ def build(theme, narrow):
             for k, n in enumerate([n for n in NODES if n[0] == side]):
                 pos[n[5]] = (x, 64 + k * (NH + GAP))
         heads["c"], pos["codeforces"] = (355, 46), (355, 64)   # above the name
-        root = (375, 64 + 2 * (NH + GAP) + NH / 2 - 52, 210, 104)
+        heads["e"] = (363, 270)                                   # and below it
+        pos["bsc"], pos["msc"] = (355, 64 + 3 * (NH + GAP)), (355, 64 + 4 * (NH + GAP))
+        root = (375, 144, 210, 92)
         ty = 64 + 5 * (NH + GAP) + 54
     H = ty + 40
     rx, ry, rw, rh = root
-    width = lambda n: 250 if n[0] == "c" and not narrow else NW
+    width = lambda n: 250 if n[0] in "ce" and not narrow else NW
 
     # one lit window per stop; the resting state stays readable without animation
     css = [f".e{{opacity:.45}}.r,.l,.t{{opacity:0}}.e,.r,.l,.t{{animation:{total:g}s linear infinite}}.p{{animation:p {total:g}s cubic-bezier(.6,0,.2,1) infinite}}"]
@@ -117,17 +120,19 @@ def build(theme, narrow):
     css.append(f".p{{transform:translateX({TX(when(seq[-1])):.1f}px)}}")
     css.append("@media (prefers-reduced-motion:reduce){.r,.l,.t,.p{animation:none}.last{opacity:1}}")
 
-    title = "Map of Abtin Dahaei's work in backend, AI agents and algorithms"
+    title = "Map of Abtin Dahaei's work in backend, AI agents and algorithms, and studies"
     o.append(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H:g}" width="{W}" height="{H:g}" role="img" aria-label="{title}"><title>{title}</title><style>{"".join(css)}</style>')
     o.append(f'<rect x=".5" y=".5" width="{W-1}" height="{H-1:g}" rx="14" fill="{c["bg"]}" stroke="{c["line"]}"/>')
 
     def edge(n):
         x, y = pos[n[5]]; cy = y + NH / 2
         if narrow:
-            tx = M + {"c": 4, "b": 13, "a": 22}[n[0]]
+            tx = M + {"c": 3, "b": 10, "a": 17, "e": 24}[n[0]]
             return f"M{tx} {ry+rh}V{cy-10:g}Q{tx} {cy:g} {tx+10} {cy:g}H{x}"
         if n[0] == "c":
             return f"M{W / 2:g} {ry:g}V{y + NH}"
+        if n[0] == "e":
+            return f"M{W / 2:g} {ry + rh:g}V{y}"
         x0, x1 = (rx, x + NW) if n[0] == "b" else (rx + rw, x)
         # leave the root spread out, so that the lines do not pile up
         k = [m for m in NODES if m[0] == n[0]].index(n)
@@ -138,19 +143,13 @@ def build(theme, narrow):
         d, i = edge(n), idx[n[5]]
         o.append(f'<path d="{d}" fill="none" stroke="{c[n[0]]}" stroke-width="1.5" opacity=".45"/>')
         o.append(f'<path class="l k{i}" d="{d}" fill="none" stroke="{c[n[0]]}" stroke-width="3"/>')
-    if not narrow:
-        (ax, ay), (bx, by) = pos[LINK[0]], pos[LINK[1]]
-        x0, y0, x1, y1 = ax + NW, ay + NH - 10, bx, by + NH - 12
-        o.append(f'<path d="M{x0} {y0}C{x0+40} {y0} {x0+10} {y1} {x0+110} {y1}H{x1}" fill="none" stroke="{c["mute"]}" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>')
-        o.append(text(BODY, "same product", 14, W / 2, y1 - 9, c["mute"], "middle"))
-
     o.append(f'<rect x="{rx}" y="{ry:g}" width="{rw}" height="{rh}" rx="10" fill="{c["ink"]}"/>')
     cx = rx + rw / 2
     o.append(text(BOLD, "Abtin Dahaei", 33 if narrow else 28, cx, ry + rh / 2 + 2, c["bg"], "middle"))
     o.append(text(BODY, "Yerevan, Armenia", 16, cx, ry + rh / 2 + 27, c["bg"], "middle"))
 
     for side, (x, yy) in heads.items():
-        at, anchor = (x, "start") if narrow or side == "b" else (x + NW, "end") if side == "a" else (W / 2, "middle")
+        at, anchor = (x, "start") if narrow or side in "be" else (x + NW, "end") if side == "a" else (W / 2, "middle")
         o.append(text(BOLD, HEAD[side], 21, at, yy, c[side], anchor))
     for n in seq:
         x, y = pos[n[5]]; i = idx[n[5]]
