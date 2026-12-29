@@ -1,11 +1,11 @@
-"""Draws the career map in assets/. To add a project, add a line to NODES and run:
+"""Draws the career map in assets/ and points README.md at it. To add a project, add a line to NODES and run:
 
     pip install fonttools brotli uharfbuzz
     python build_map.py FONT_DIR     # folder with the @fontsource .woff2 files
 
 Text becomes outlines, because GitHub does not load fonts inside images.
 """
-import sys, io, pathlib
+import sys, io, re, hashlib, pathlib
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
@@ -173,8 +173,15 @@ def build(theme, narrow):
         last = " last" if i == len(seq) - 1 else ""
         o.append(text(MONO, lab, 12, 6 if edge_r else 0, ty - 23, c["ink"], "end" if edge_r else "middle", f'class="t k{i}{last}"'))
     o.append("</g></svg>")
-    name = OUT / f"map-{theme}{'-narrow' if narrow else ''}.svg"
-    name.write_text("\n".join(o)); print(name.name, name.stat().st_size, f"{W}x{H:g}")
+    svg = "\n".join(o)
+    # GitHub and browsers keep an old image for minutes, so each new drawing gets a new name
+    stem = f"map-{theme}{'-narrow' if narrow else ''}"
+    name = OUT / f"{stem}.{hashlib.sha256(svg.encode()).hexdigest()[:8]}.svg"
+    for old in OUT.glob(f"{stem}.*svg"):
+        old.unlink()
+    name.write_text(svg); print(name.name, f"{W}x{H:g}")
+    readme = OUT.parent / "README.md"
+    readme.write_text(re.sub(rf"assets/{stem}\.(\w+\.)?svg", f"assets/{name.name}", readme.read_text()))
 
 
 for t in THEMES:

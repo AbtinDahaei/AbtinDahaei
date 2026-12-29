@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="assets/map-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.svg">
-  <img alt="Map of Abtin Dahaei's work since 2018. Algorithms: Codeforces, Quera. Backend: GeekVP, Fabrinow, Shenakht, django-actlog, TopicMail. AI agents and ML: TinyTimeTransformer, Aladdin, EEGMamba, LangChain, Shenakht AI. Education: BSc from September 2018, MSc from September 2023." src="assets/map-light.svg" width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map-dark-narrow.41ca2e37.svg">
+  <source media="(max-width: 600px)" srcset="assets/map-light-narrow.4cfc550d.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.0427bb9f.svg">
+  <img alt="Map of Abtin Dahaei's work since 2018. Algorithms: Codeforces, Quera. Backend: GeekVP, Fabrinow, Shenakht, django-actlog, TopicMail. AI agents and ML: TinyTimeTransformer, Aladdin, EEGMamba, LangChain, Shenakht AI. Education: BSc from September 2018, MSc from September 2023." src="assets/map-light.767c7037.svg" width="100%">
 </picture>
 
 I build backends in Python and Django, and AI agents that do real work through them: handling email, managing tasks and meetings, answering questions about a course.
