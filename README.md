@@ -1,0 +1,32 @@
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="assets/map-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.svg">
+  <img alt="Map of Abtin Dahaei's work since 2021. Backend: GeekVP, Fabrinow, Shenakht, django-actlog, TopicMail. AI agents and ML: TinyTimeTransformer, Aladdin, EEGMamba, LangChain, Shenakht AI." src="assets/map-light.svg" width="100%">
+</picture>
+
+I build backends in Python and Django, and AI agents that do real work through them: handling email, managing tasks and meetings, answering questions about a course.
+
+I'm open to remote work. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/abtin-dahaei/).
+
+## TopicMail
+
+<a href="https://github.com/AbtinDahaei/TopicMail"><img alt="An email arrives in its sender's Telegram topic, and an answer is typed and sent" src="https://raw.githubusercontent.com/AbtinDahaei/TopicMail/main/docs/media/demo.gif" width="100%"></a>
+
+Your Gmail as a private Telegram group, with a topic for every sender. Write in a topic and the sender gets a normal email back. It runs on Cloudflare Workers with no packages in the running program.
+
+[Try the bot](https://t.me/TopicMailBot) or [read the code](https://github.com/AbtinDahaei/TopicMail).
+
+## More open source
+
+- **[Google Tasks for LangChain](https://github.com/langchain-ai/langchain-google/pull/1410)**<br>Five tools that let an agent create, read, update and delete Google Tasks. Merged into `langchain-google-community`.
+- **[django-actlog](https://github.com/AbtinDahaei/django-actlog)**<br>Event logging for Django that records only what you ask it to. `pip install django-actlog`
+- **[skyroom-python](https://github.com/AbtinDahaei/skyroom-python)**<br>My fork of a Python client for the Skyroom video API, with sessions and room attendance added.
+- **[EEGMamba](https://github.com/AbtinDahaei/EEGMamba)**<br>My fork of the EEG model, with the training and tuning code I used during my MSc in Computer Science.
+- **[TinyTimeTransformer](https://github.com/AbtinDahaei/TinyTimeTransformer)**<br>A small PyTorch transformer that forecasts time series.
+
+## What I work with
+
+**Backend:** Python, Django, Django REST Framework, Channels, Celery, PostgreSQL, MySQL, Redis<br>
+**AI agents:** LangChain, LangGraph, RAG, Model Context Protocol, OpenRouter<br>
+**Shipping it:** Docker, GitHub Actions, Nginx, Linux, pytest
