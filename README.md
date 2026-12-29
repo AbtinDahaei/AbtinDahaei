@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map-dark-narrow.svg">
   <source media="(max-width: 600px)" srcset="assets/map-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.svg">
-  <img alt="Map of Abtin Dahaei's work since 2021. Backend: GeekVP, Fabrinow, Shenakht, django-actlog, TopicMail. AI agents and ML: TinyTimeTransformer, Aladdin, EEGMamba, LangChain, Shenakht AI." src="assets/map-light.svg" width="100%">
+  <img alt="Map of Abtin Dahaei's work since 2018. Algorithms: Codeforces. Backend: GeekVP, Fabrinow, Shenakht, django-actlog, TopicMail. AI agents and ML: TinyTimeTransformer, Aladdin, EEGMamba, LangChain, Shenakht AI." src="assets/map-light.svg" width="100%">
 </picture>
 
 I build backends in Python and Django, and AI agents that do real work through them: handling email, managing tasks and meetings, answering questions about a course.
@@ -24,6 +24,10 @@ Your Gmail as a private Telegram group, with a topic for every sender. Write in 
 - **[skyroom-python](https://github.com/AbtinDahaei/skyroom-python)**<br>My fork of a Python client for the Skyroom video API, with sessions and room attendance added.
 - **[EEGMamba](https://github.com/AbtinDahaei/EEGMamba)**<br>My fork of the EEG model, with the training and tuning code I used during my MSc in Computer Science.
 - **[TinyTimeTransformer](https://github.com/AbtinDahaei/TinyTimeTransformer)**<br>A small PyTorch transformer that forecasts time series.
+
+## Codeforces
+
+I competed as [dahaeehossein](https://codeforces.com/profile/dahaeehossein) from 2018 to 2020: 33 rated contests, with a peak rating of 1622 (Expert). My [solutions](https://github.com/AbtinDahaei/CodeForces_Solutions) are here on GitHub.
 
 ## What I work with
 
