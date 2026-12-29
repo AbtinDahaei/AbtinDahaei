@@ -21,15 +21,15 @@ NODES = [
     ("b", "GeekVP", "2021 to 2023", (2021, 8), "Django REST APIs and SQL schemas", "geekvp"),
     ("b", "Fabrinow", "2025 to 2026", (2025, 5), "Multi-tenant web app in Django", "fabrinow"),
     ("b", "Shenakht", "2026", (2026, 2), "Learning platform, about 1000 users", "shenakht"),
-    ("b", "django-actlog", "Jul 2026", (2026, 7.6), "Event logging for Django, on PyPI", "actlog"),
+    ("b", "django-actlog", "Jul 2026", (2026, 7), "Event logging for Django, on PyPI", "actlog"),
     ("b", "TopicMail", "Dec 2026", (2026, 12), "Your Gmail as a Telegram group", "topicmail"),
     ("a", "TinyTimeTransformer", "Jun 2025", (2025, 6), "Small forecasting transformer", "ttt"),
     ("a", "Aladdin", "2025 to 2026", (2025, 8), "Assistant for email, tasks, meetings", "aladdin"),
     ("a", "EEGMamba", "Nov 2025", (2025, 11), "Emotion from EEG, for my MSc", "eeg"),
     ("a", "LangChain", "Dec 2025", (2025, 12), "Google Tasks toolkit, merged", "langchain"),
     ("a", "Shenakht AI", "2026", (2026, 2.5), "RAG chatbot and smart reports", "rag"),
-    ("e", "BSc", "Aug 2023", (2023, 8), "Computer Engineering", "bsc"),
-    ("e", "MSc", "Jul 2026", (2026, 7), "Computer Science", "msc"),
+    ("e", "BSc", "Sep 2018", (2018, 9), "Computer Engineering", "bsc"),
+    ("e", "MSc", "Sep 2023", (2023, 9), "Computer Science", "msc"),
 ]
 HEAD = {"b": "Backend", "a": "AI agents and ML", "c": "Algorithms", "e": "Education"}
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
