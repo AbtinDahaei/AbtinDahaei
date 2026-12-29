@@ -16,7 +16,7 @@ OUT = pathlib.Path(__file__).resolve().parent.parent / "assets"
 
 # side, title, short date, when on the timeline (year, month), line below, id
 NODES = [
-    ("c", "Codeforces", "2018 to 2020", (2018, 11), "Expert, peak rating 1622", "codeforces"),
+    ("c", "Codeforces", "2018 to 2020", (2018, 11), "271 solved, peak 1622 (Expert)", "codeforces"),
     ("c", "Quera", "2022 to 2024", (2022, 8), "109 problems solved", "quera"),
     ("b", "GeekVP", "2021 to 2023", (2021, 8), "Django REST APIs and SQL schemas", "geekvp"),
     ("b", "Fabrinow", "2025 to 2026", (2025, 5), "Multi-tenant web app in Django", "fabrinow"),

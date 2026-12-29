@@ -27,7 +27,7 @@ Your Gmail as a private Telegram group, with a topic for every sender. Write in 
 
 ## Problem solving
 
-- **[Codeforces](https://codeforces.com/profile/dahaeehossein)**<br>33 rated contests from 2018 to 2020, with a peak rating of 1622 (Expert). [See my solutions](https://github.com/AbtinDahaei/CodeForces_Solutions).
+- **[Codeforces](https://codeforces.com/profile/dahaeehossein)**<br>271 problems solved and 33 rated contests from 2018 to 2020, with a peak rating of 1622 (Expert). [See my solutions](https://github.com/AbtinDahaei/CodeForces_Solutions).
 - **[Quera](https://github.com/AbtinDahaei/Quera_Solutions)**<br>109 problems from the Iranian programming site, solved mostly in C++ and Python.
 
 ## What I work with
