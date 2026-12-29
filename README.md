@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map-dark-narrow.svg">
   <source media="(max-width: 600px)" srcset="assets/map-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.svg">
-  <img alt="Map of Abtin Dahaei's work since 2018. Algorithms: Codeforces. Backend: GeekVP, Fabrinow, Shenakht, django-actlog, TopicMail. AI agents and ML: TinyTimeTransformer, Aladdin, EEGMamba, LangChain, Shenakht AI. Education: BSc in August 2023, MSc in July 2026." src="assets/map-light.svg" width="100%">
+  <img alt="Map of Abtin Dahaei's work since 2018. Algorithms: Codeforces, Quera. Backend: GeekVP, Fabrinow, Shenakht, django-actlog, TopicMail. AI agents and ML: TinyTimeTransformer, Aladdin, EEGMamba, LangChain, Shenakht AI. Education: BSc in August 2023, MSc in July 2026." src="assets/map-light.svg" width="100%">
 </picture>
 
 I build backends in Python and Django, and AI agents that do real work through them: handling email, managing tasks and meetings, answering questions about a course.
@@ -25,9 +25,10 @@ Your Gmail as a private Telegram group, with a topic for every sender. Write in 
 - **[EEGMamba](https://github.com/AbtinDahaei/EEGMamba)**<br>My fork of the EEG model, with the training and tuning code I used during my MSc in Computer Science.
 - **[TinyTimeTransformer](https://github.com/AbtinDahaei/TinyTimeTransformer)**<br>A small PyTorch transformer that forecasts time series.
 
-## Codeforces
+## Problem solving
 
-I competed as [dahaeehossein](https://codeforces.com/profile/dahaeehossein) from 2018 to 2020: 33 rated contests, with a peak rating of 1622 (Expert). My [solutions](https://github.com/AbtinDahaei/CodeForces_Solutions) are here on GitHub.
+- **[Codeforces](https://codeforces.com/profile/dahaeehossein)**<br>33 rated contests from 2018 to 2020, with a peak rating of 1622 (Expert). [See my solutions](https://github.com/AbtinDahaei/CodeForces_Solutions).
+- **[Quera](https://github.com/AbtinDahaei/Quera_Solutions)**<br>109 problems from the Iranian programming site, solved mostly in C++ and Python.
 
 ## What I work with
 

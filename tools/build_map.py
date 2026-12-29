@@ -17,6 +17,7 @@ OUT = pathlib.Path(__file__).resolve().parent.parent / "assets"
 # side, title, short date, when on the timeline (year, month), line below, id
 NODES = [
     ("c", "Codeforces", "2018 to 2020", (2018, 11), "Expert, peak rating 1622", "codeforces"),
+    ("c", "Quera", "2022 to 2024", (2022, 8), "109 problems solved", "quera"),
     ("b", "GeekVP", "2021 to 2023", (2021, 8), "Django REST APIs and SQL schemas", "geekvp"),
     ("b", "Fabrinow", "2025 to 2026", (2025, 5), "Multi-tenant web app in Django", "fabrinow"),
     ("b", "Shenakht", "2026", (2026, 2), "Learning platform, about 1000 users", "shenakht"),
@@ -97,12 +98,12 @@ def build(theme, narrow):
             x = M if side == "b" else W - M - NW
             heads[side] = (x, 46)
             for k, n in enumerate([n for n in NODES if n[0] == side]):
-                pos[n[5]] = (x, 64 + k * (NH + GAP))
-        heads["c"], pos["codeforces"] = (355, 46), (355, 64)   # above the name
-        heads["e"] = (363, 270)                                   # and below it
-        pos["bsc"], pos["msc"] = (355, 64 + 3 * (NH + GAP)), (355, 64 + 4 * (NH + GAP))
-        root = (375, 144, 210, 92)
-        ty = 64 + 5 * (NH + GAP) + 54
+                pos[n[5]] = (x, 64 + k * 92.5)
+        heads["c"], pos["codeforces"], pos["quera"] = (355, 46), (355, 64), (355, 64 + NH + GAP)   # above the name
+        heads["e"] = (363, 344)                                   # and below it
+        pos["bsc"], pos["msc"] = (355, 64 + 4 * (NH + GAP)), (355, 64 + 5 * (NH + GAP))
+        root = (375, 218, 210, 92)
+        ty = 64 + 6 * (NH + GAP) + 54
     H = ty + 40
     rx, ry, rw, rh = root
     width = lambda n: 250 if n[0] in "ce" and not narrow else NW
